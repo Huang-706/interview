@@ -1,0 +1,17 @@
+node_modules/
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+# 实验/测试产生的临时库，仅保留 grad2026.db 作为交付数据库
+data/app.db*
+data/checkin.db*
+data/event.db*
+data/event-checkin.db*
+data/fresh_test.db
+data/itest_*.db
+data/live.db*
+data/db.sqlite*
+data/_*.txt
+dist*/
+.DS_Store
+npm-debug.log*

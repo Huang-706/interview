@@ -1,0 +1,61 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 保留 node_modules 一起提交：面试现场无网络也能直接 npm run dev
+# node_modules  ← 故意不忽略
+
+# 临时排查记录与多余构建产物
+_procs.txt
+data_node_list.txt
+data_proc_info.txt
+dist2/
+dist3/
+dist4/
+dist5/
+dist6/
+dist7/
+dist8/
+
+# 未使用的模板残留
+src/views/HomeView.vue
+src/components/TopNav.vue
+src/assets/logo.svg
+playwright.config.js
+vitest.config.js
+
+.DS_Store
+dist-ssr
+coverage
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+
+.eslintcache
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/
+
+# Vite
+*.timestamp-*-*.mjs
+
+test-results/
+playwright-report/
